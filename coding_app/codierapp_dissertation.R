@@ -719,7 +719,7 @@ statement_type_actclaim_input <- radioButtons("statement_type_actclaim", label =
 
 valclaim_input <- radioButtons("valclaim", label = "Geltungsanspruch",
                                choices = c("Allgemeingültigkeit/sichere Aussage" = 11,
-                                           "persönliche Wahrnehmung/Erfahrung/unsichere Aussage" = 12,
+                                           "persönliche Wahrnehmung/Erfahrung/unsichere Aussage/Zustandsbeschreibung" = 12,
                                            "formallogische Gültigkeit" = 13),
                                selected = character(0))
 
